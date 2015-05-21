@@ -1,1 +1,1 @@
-GitHub told me to add a Footer, so I did :)
+All of these pages are shared and ever evolving, feel freed to edit at will :)
