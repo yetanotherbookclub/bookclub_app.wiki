@@ -1,1 +1,1 @@
-All of these pages are shared and ever evolving, feel freed to edit at will :)
+All of these pages are shared and ever evolving, feel free to edit them at will :)
